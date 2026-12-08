@@ -9,7 +9,7 @@
 
 
 
-<h2 align="center">🟣 Primer año</h2>
+<h2 align="center"> Primer año</h2>
 
 <table align="center">
 <tr>
@@ -30,7 +30,7 @@
 </tr>
 </table>
 
-<h2 align="center">🟣 Segundo año</h2>
+<h2 align="center"> Segundo año</h2>
 
 <table align="center">
 <tr>
@@ -71,7 +71,7 @@
 </tr>
 </table>
 
-<h2 align="center">🟣 Tercer año</h2>
+<h2 align="center"> Tercer año</h2>
 
 <table align="center">
 <tr>
@@ -96,9 +96,9 @@
 </tr>
 </table>
 
-<h2 align="center">🟣 Cuarto año</h2>
+<h2 align="center"> Cuarto año</h2>
 
-<h2 align="center">🟣 Quinto año</h2>
+<h2 align="center"> Quinto año</h2>
 
 <table align="center">
 <tr>
