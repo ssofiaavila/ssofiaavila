@@ -100,5 +100,18 @@
 
 <h2 align="center">🟣 Quinto año</h2>
 
+<table align="center">
+<tr>
+<td align="center" width="350">
+  <a href="https://github.com/ssofiaavila/Aspectos-Eticos-Sociales-y-Profesionales-Avanzados-de-Informatica-Informatica-UNLP"><img src="https://img.shields.io/badge/Aspectos%20%C3%89ticos%20Sociales%20y%20Profesionales%20Avanzados-b19cd9?style=for-the-badge&logoColor=white"></a><br>
+  <a href="https://github.com/ssofiaavila/Aspectos-Eticos-Sociales-y-Profesionales-Avanzados-de-Informatica-Informatica-UNLP"><img src="https://img.shields.io/github/stars/ssofiaavila/Aspectos-Eticos-Sociales-y-Profesionales-Avanzados-de-Informatica-Informatica-UNLP?style=flat-square&color=b19cd9&label=%E2%98%85"></a>
+</td>
+<td align="center" width="350">
+  <a href="https://github.com/ssofiaavila/Aspectos-Sociales-y-Profesionales-Avanzados-de-Informatica-Informatica-UNLP"><img src="https://img.shields.io/badge/Aspectos%20Sociales%20y%20Profesionales%20Avanzados-b19cd9?style=for-the-badge&logoColor=white"></a><br>
+  <a href="https://github.com/ssofiaavila/Aspectos-Sociales-y-Profesionales-Avanzados-de-Informatica-Informatica-UNLP"><img src="https://img.shields.io/github/stars/ssofiaavila/Aspectos-Sociales-y-Profesionales-Avanzados-de-Informatica-Informatica-UNLP?style=flat-square&color=b19cd9&label=%E2%98%85"></a>
+</td>
+</tr>
+</table>
+
 <br>
 
